@@ -1,0 +1,10 @@
+name: NoVillagerTrade
+version: 1.0.0
+main: dev.novillagertrade.NoVillagerTrade
+api-version: "1.21"
+description: Prevents players from trading with villagers.
+author: BasperLasper
+permissions:
+  novillagertrade.bypass:
+    description: Bypass the trade block.
+    default: op
